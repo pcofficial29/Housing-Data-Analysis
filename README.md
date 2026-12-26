@@ -401,8 +401,7 @@ Based on the analysis, the following business recommendations can be considered:
 
 # Skills Demonstrated
 Through this project, I applied the following technical and analytical skills:
-**Data Analysis**
-
+- Data Analysis
 - Data exploration and validation.
 - Data cleaning and transformation.
 - Descriptive and comparative analysis.
