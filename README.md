@@ -1,4 +1,5 @@
 # Housing-Data-Analysis
+The Housing Data Analysis project focuses on analysing housing market trends, property sales performance, regional price variations, and the factors influencing property prices. Using a dataset of 100,000 housing transactions, this project applies Microsoft Excel, Google Cloud BigQuery, SQL, and Power BI to explore historical housing data and generate meaningful business insights. The analysis examines property prices across different regions and house types, compares offer prices with actual purchase prices, evaluates sales growth, and explores the relationship between housing prices and economic indicators such as inflation and interest rates. The project culminates in an interactive three-page Power BI dashboard designed to support housing market evaluation and data-driven decision-making.
 
 **Author:** Prema Chowdhury | Data Analyst
 
